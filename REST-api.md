@@ -28,3 +28,19 @@
 
 ### 글 내용 보기
  * path ```/api/post/:postId (get) ```
+ * param
+  - postId : 1234
+
+
+### 글 내용 쓰기
+ * path ```/api/post (post) ```
+ * param
+{ "writerId" : 19480815, "title" : "애국가", "contents" : "동해물과 백두산이 마르고 닳도록", "image" : "true" }
+
+### 글 내용 삭제
+ * path ```/api/post/:postId (delete) ```
+ * param
+
+### 글 내용 수정
+ * path ```/api/post (put) ```
+ * param
