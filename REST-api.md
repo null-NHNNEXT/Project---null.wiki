@@ -6,9 +6,9 @@
 ```
  * result
 ```
-{ "result" : "success" }
-{ "result" : "error", "error" : "duplicated penName" }
-{ "result" : "error", "error" : "boardId not found" }
+{ "error" : null, "result" : "token(JWT)" }
+{ "error" : "duplicated penName" }
+{ "error" : "boardId not found" }
 ```
 
 ### 게시물 목록
