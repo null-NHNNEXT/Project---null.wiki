@@ -39,7 +39,7 @@
  * path ```/api/post (post) ```
  * param
 ```
-{ "boardId" : 12, "writerId" : 19480815, "title" : "애국가", "contents" : "동해물과 백두산이 마르고 닳도록", "image" : "true" }
+{ "boardId" : 12, "title" : "애국가", "contents" : "동해물과 백두산이 마르고 닳도록", "image" : "true" }
 ```
  * result
 ```
