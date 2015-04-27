@@ -94,7 +94,7 @@
 { "result" : "error", "error" : "postId not found" }
 ```
 
-### 댓글 삭제
+### 댓글 삭제 (미지원)
  * path ```/api/comment/:commentId (delete) ```
  * param
   - commentId : 123456
